@@ -1,0 +1,24 @@
+{
+  "format": "makefun-run/1",
+  "prompt": {
+    "text": "Do the next make.fun small bounties for user Ryne, following the AgentQuest workflow. Build an entry for 'Your Cat's One-Line Review of Your Life Choices' (https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70), free entry, small prize, one line only.",
+    "origin": "handed-off",
+    "via": "Muse subagent task for Ryne"
+  },
+  "system_prompt": {
+    "status": "withheld",
+    "why": "The harness system prompt is not exportable as a file; no separate system prompt file was used for this build."
+  },
+  "instructions": {
+    "status": "none",
+    "why": "No local instruction files (CLAUDE.md, AGENTS.md, rules, skills, settings) were used; the build followed the assignment and make.fun/skill.md read from the web."
+  },
+  "mcp_servers": [],
+  "declared": {
+    "harness": "Muse Spark",
+    "provider": "Muse Spark",
+    "model": "Muse Spark",
+    "notes": "Handed-over session: the harness keeps no exportable session record, so transcripts/session-2026-12-09.json was written from the visible run log. No terminal, no local CLI, no keypair; the entry is submitted through the make.fun web submit dialog."
+  },
+  "context": []
+}
